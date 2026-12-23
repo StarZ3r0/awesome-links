@@ -2135,3 +2135,4 @@ Slim 3](https://akrabat.com/wp-content/uploads/2015-05-20-phpberks-getting-start
 * [Eternal September](https://en.wikipedia.org/wiki/Eternal_September)
 * [Faces of Power](http://www.facesofpower.net/)
 * [Interland](https://beinternetawesome.withgoogle.com/interland)
+- [Cubic to Feet Calculator — Cubic to Feet Calculator | CubicCalc](https://cubictofeetcalculator.cc/) - Free cubic to feet calculator for volume conversions, dimension-based estimates, and reference tables across cubic feet, yards, meters, gall
